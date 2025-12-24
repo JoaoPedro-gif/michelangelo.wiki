@@ -1,0 +1,1 @@
+[text]https://notebooklm.google.com/notebook/200dc6c4-cfb6-46d3-9b14-337d1db04d64(url)
